@@ -18,5 +18,9 @@ public class Table implements InterfaceTable {
     @Override
     public void delete(String key) {
     }
+
+    @Override
+    public void containsKey(String key) {
+    }
     
 }
