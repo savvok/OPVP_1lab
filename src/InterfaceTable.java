@@ -11,4 +11,6 @@ public interface InterfaceTable {
 
     void delete(String key);
 
+    void containsKey(String key);
+
 }
